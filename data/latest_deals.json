@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:52:00.606Z",
+  "generatedAt": "2026-12-21T02:07:01.808Z",
   "source": "travelpayouts-aviasales-data-api",
   "market": "us",
   "deals": [
@@ -17,7 +17,7 @@
         "maxPrice": 350,
         "maxResults": 3
       },
-      "checkedAt": "2026-12-20T22:52:00.606Z",
+      "checkedAt": "2026-12-21T02:07:01.808Z",
       "bestPrice": null,
       "currency": "USD",
       "underTarget": false,
